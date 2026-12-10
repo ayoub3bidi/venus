@@ -10,7 +10,7 @@
     <img src="https://img.shields.io/badge/Styled%20With-Tailwind-blue" alt="Styled With Tailwind"/>
 </p>
 
-> **Solar Stack** — scaffold a customized copy with one command: see the [ecosystem map](https://github.com/ayoub3bidi/sun/blob/v1.0.0/docs/SOLAR_STACK.md)
+> Part of the **Solar Stack**: scaffold a customized copy with one command. See the [Solar Stack page](https://github.com/ayoub3bidi/sun/blob/main/docs/SOLAR_STACK.md).
 
 ## Overview
 
